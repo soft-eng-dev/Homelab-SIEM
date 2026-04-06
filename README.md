@@ -1,4 +1,4 @@
-# 🖥️ HomeLab SIEM
+# HomeLab SIEM
 
 > Building a SOC home lab from scratch to simulate real attacks and detect them with custom rules in Elastic SIEM.
 
@@ -45,7 +45,7 @@ Both VMs connected via a Host-only network — attacks stay contained, nothing t
 ```
 user.name: "ANONYMOUS LOGON"
 ```
-**Result:** 8 Medium severity alerts (risk score: 47) ✅
+**Result:** 24 Medium severity alerts (risk score: 47) ✅
 
 ---
 
